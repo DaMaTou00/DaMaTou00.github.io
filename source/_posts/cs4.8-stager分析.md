@@ -5,7 +5,7 @@ tags:
   - 安全
   - 木马分析
 categories:
-  - 学习笔记
+  - 木马分析
 ---
 # 4.8 stager分析
 

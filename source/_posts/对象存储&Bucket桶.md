@@ -3,11 +3,11 @@ title: "对象存储&Bucket桶"
 date: 2026-12-09 23:25:00
 tags:
  - 对象存储
- - 云安全
+ - 云原生安全
  - Bucket
  - AK/SK
 categories:
- - 云安全
+ - 云原生安全
 ---
 
 # 对象存储&Bucket桶
